@@ -1,0 +1,17 @@
+[project]
+name = "brain-health-llm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ayooluwa Fadeyibi", email = "fadeyibi2016@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+brain-health-llm = "brain_health_llm:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
