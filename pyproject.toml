@@ -7,7 +7,10 @@ authors = [
     { name = "Ayooluwa Fadeyibi", email = "fadeyibi2016@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+    "torch>=2.15.0",
+]
 
 [project.scripts]
 brain-health-llm = "brain_health_llm:main"
